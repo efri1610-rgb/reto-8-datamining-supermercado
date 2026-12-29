@@ -100,5 +100,5 @@ Tras normalizar las variables mediante `StandardScaler`, se seleccionó **k = 3*
 
 **Eva Plana Obispo**  
 Especialista en Logística y Retail | Análisis de Datos, BI & Machine Learning  
-* **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+* **LinkedIn:** [https://linkedin.com](https://linkedin.com/in/eva-plana-obispo)
 * **GitHub:** [github.com/efri1610-rgb](https://github.com/efri1610-rgb)
